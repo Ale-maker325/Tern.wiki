@@ -5,7 +5,10 @@
 ---
 
 ### 📚 Tern (Основная прошивка)
-* 🛠️ **[[Hardware|Аппаратная часть и Пинауты]]**
+* 🛠️ **[[Hardware|Аппаратная часть]]**
+  * ❄️ **[[Hardware-Tern-Arctic|Tern Arctic (nRF52840)]]**
+  * 🐥 **[[Hardware-Tern-Little|Tern Little (XIAO nRF52840)]]**
+  * ⚡ **[[Hardware-Tern-Swift|Tern Swift (ESP32-S3 Zero)]]**
 * ⚙️ **[[Getting-Started|Сборка и прошивка]]**
 * 💻 **[[CLI-Commands|Справочник команд CLI]]**
 * 📶 **[[BLE-Binding|Режим биндинга (BLE)]]**
