@@ -1,37 +1,37 @@
 ### 🕊️ Tern Wiki
 
-* 🏠 **[[Home|Главная страница]]**
+* [🏠 Главная страница](Home)
 
 ---
 
 ### 📚 Tern (Основная прошивка)
-* 🛠️ **[[Hardware|Аппаратная часть]]**
-  * ❄️ **[[Hardware-Tern-Arctic|Tern Arctic (nRF52840)]]**
-  * 🐥 **[[Hardware-Tern-Little|Tern Little (XIAO nRF52840)]]**
-  * ⚡ **[[Hardware-Tern-Swift|Tern Swift (ESP32-S3 Zero)]]**
-* ⚙️ **[[Getting-Started|Сборка и прошивка]]**
-* 💻 **[[CLI-Commands|Справочник команд CLI]]**
-* 📶 **[[BLE-Binding|Режим биндинга (BLE)]]**
-* 🏗️ **[[Software-Architecture|Архитектура ПО]]**
+* [🛠️ Аппаратная часть](Hardware)
+  * [❄️ Tern Arctic (nRF52840)](Hardware-Tern-Arctic)
+  * [🐥 Tern Little (XIAO nRF52840)](Hardware-Tern-Little)
+  * [⚡ Tern Swift (ESP32-S3 Zero)](Hardware-Tern-Swift)
+* [⚙️ Сборка и прошивка](Getting-Started)
+* [💻 Справочник команд CLI](CLI-Commands)
+* [📶 Режим биндинга (BLE)](BLE-Binding)
+* [🏗️ Архитектура ПО](Software-Architecture)
 
 ---
 
 ### 📡 Meshtastic
-* 🔌 **[[Meshtastic-Hardware|Платформы (nRF52840 / ESP32-S3)]]**
-* 🔄 **[[Meshtastic-Comparison|Отличия Tern от Meshtastic]]**
-* 🛠️ **[[Meshtastic-Firmware|Конфигурация и сборка]]**
+* [🔌 Платформы (nRF52840 / ESP32-S3)](Meshtastic-Hardware)
+* [🔄 Отличия Tern от Meshtastic](Meshtastic-Comparison)
+* [🛠️ Конфигурация и сборка](Meshtastic-Firmware)
 
 ---
 
 ### 🕸️ MeshCore
-* ℹ️ **[[MeshCore-Overview|Обзор MeshCore]]**
-* ⚙️ **[[MeshCore-Setup|Совместимость и прошивка]]**
+* [ℹ️ Обзор MeshCore](MeshCore-Overview)
+* [⚙️ Совместимость и прошивка](MeshCore-Setup)
 
 ---
 
 ### 🌐 Reticulum Network Stack
-* ℹ️ **[[Reticulum-Overview|Введение в Reticulum]]**
-* 📻 **[[RNode-Firmware|Режим RNode (LoRa ТД/Модем)]]**
+* [ℹ️ Введение в Reticulum](Reticulum-Overview)
+* [📻 Режим RNode (LoRa ТД/Модем)](RNode-Firmware)
 
 ---
 
