@@ -4,19 +4,31 @@
 
 ---
 
-### 📚 Документация
-* 🛠️ **[[Hardware|Аппаратная часть]]**
+### 📚 Tern (Основная прошивка)
+* 🛠️ **[[Hardware|Аппаратная часть и Пинауты]]**
 * ⚙️ **[[Getting-Started|Сборка и прошивка]]**
-* 💻 **[[CLI-Commands|Справочник CLI]]**
-* 📶 **[[BLE-Binding|Режим биндинга]]**
+* 💻 **[[CLI-Commands|Справочник команд CLI]]**
+* 📶 **[[BLE-Binding|Режим биндинга (BLE)]]**
 * 🏗️ **[[Software-Architecture|Архитектура ПО]]**
 
 ---
 
 ### 📡 Meshtastic
-* 🔌 **[[Meshtastic-Hardware|Поддерживаемые платы (nRF52 / ESP32)]]**
+* 🔌 **[[Meshtastic-Hardware|Платформы (nRF52840 / ESP32-S3)]]**
 * 🔄 **[[Meshtastic-Comparison|Отличия Tern от Meshtastic]]**
-* 🛠️ **[[Meshtastic-Firmware|Миграция и прошивка]]**
+* 🛠️ **[[Meshtastic-Firmware|Конфигурация и сборка]]**
+
+---
+
+### 🕸️ MeshCore
+* ℹ️ **[[MeshCore-Overview|Обзор MeshCore]]**
+* ⚙️ **[[MeshCore-Setup|Совместимость и прошивка]]**
+
+---
+
+### 🌐 Reticulum Network Stack
+* ℹ️ **[[Reticulum-Overview|Введение в Reticulum]]**
+* 📻 **[[RNode-Firmware|Режим RNode (LoRa ТД/Модем)]]**
 
 ---
 
