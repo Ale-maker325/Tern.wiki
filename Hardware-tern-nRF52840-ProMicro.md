@@ -119,6 +119,6 @@
 
 > 📖 **Подробное руководство по настройке, компиляции и прошивке Meshtastic для этой платы читайте в отдельном разделе Wiki:**
 > 
-> ➡️ **[Инструкция по настройке и прошивке Meshtastic для tern-nRF52840 ProMicro](./Meshtastic_Setup.md)** *(Страница в процессе наполнения)*
+> ➡️ **[Инструкция по настройке и прошивке Meshtastic для tern-nRF52840 ProMicro](./Meshtastic-tern-nRF52840-ProMicro.md)**
 
 Tern/wiki/Meshtastic-tern-nRF52840-ProMicro
