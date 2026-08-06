@@ -9,10 +9,10 @@
 ---
 
 ### 📚 Tern (Основная прошивка)
-* [🛠️ Аппаратная часть](Hardware)
-  * [❄️ tern-nRF52840 ProMicro (nRF52840)](Hardware-tern-nRF52840-ProMicro)
-  <!--* [🐥 Tern Little (XIAO nRF52840)](Hardware-Tern-Little)-->
-  <!--* [⚡ Tern Swift (ESP32-S3 Zero)](Hardware-Tern-Swift)-->
+<!--** [🛠️ Аппаратная часть](Hardware)-->
+* [❄️ tern-nRF52840 ProMicro (nRF52840)](Hardware-tern-nRF52840-ProMicro)
+<!--* [🐥 Tern Little (XIAO nRF52840)](Hardware-Tern-Little)-->
+<!--* [⚡ Tern Swift (ESP32-S3 Zero)](Hardware-Tern-Swift)-->
 <!--* [⚙️ Сборка и прошивка](Getting-Started)-->
 <!--* [💻 Справочник команд CLI](CLI-Commands)-->
 <!--* [📶 Режим биндинга (BLE)](BLE-Binding)-->
