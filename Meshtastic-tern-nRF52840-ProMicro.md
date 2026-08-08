@@ -28,7 +28,8 @@
 
 * 📥 <!-- Открывающие ** перед [, закрывающие ** после URL -->
 **[Скачать прошивку 2.7.15 для варианта с батареей 2S/3S](https://github.com/Ale-maker325/Tern/tree/main/firmware/meshtastic/2.7.15)**
-* 📥**[Скачать прошивку 2.7.26 для варианта с батареей 2S](https://github.com/Ale-maker325/Tern/tree/main/firmware/meshtastic/2.7.26)**
+* 📥
+**[Скачать прошивку 2.7.26 для варианта с батареей 2S](https://github.com/Ale-maker325/Tern/tree/main/firmware/meshtastic/2.7.26)**
 
 
 ### Инструкция по установке `.uf2` файла:
