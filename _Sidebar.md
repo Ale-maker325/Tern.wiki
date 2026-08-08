@@ -1,42 +1,42 @@
 <!-- ========================================================================= -->
-<!-- БОКОВАЯ ПАНЕЛЬ НАВИГАЦИИ (WIKI SIDEBAR)                                   -->
+<!-- БІЧНА ПАНЕЛЬ НАВІГАЦІЇ (WIKI SIDEBAR)                                     -->
 <!-- ========================================================================= -->
 
 ### 🕊️ Tern Wiki
 
-* [🏠 Главная страница](Home)
+* [🏠 Головна сторінка](Home)
 
 ---
 
-### 📚 Tern (Основная прошивка)
-<!--** [🛠️ Аппаратная часть](Hardware)-->
+### 📚 Tern (Основна прошивка)
+<!--** [🛠️ Апаратна частина](Hardware)-->
 * [❄️ tern-nRF52840 ProMicro (nRF52840)](Hardware-tern-nRF52840-ProMicro)
 <!--* [🐥 Tern Little (XIAO nRF52840)](Hardware-Tern-Little)-->
 <!--* [⚡ Tern Swift (ESP32-S3 Zero)](Hardware-Tern-Swift)-->
-<!--* [⚙️ Сборка и прошивка](Getting-Started)-->
-<!--* [💻 Справочник команд CLI](CLI-Commands)-->
-<!--* [📶 Режим биндинга (BLE)](BLE-Binding)-->
-<!--* [🏗️ Архитектура ПО](Software-Architecture)-->
+<!--* [⚙️ Збирання та прошивка](Getting-Started)-->
+<!--* [💻 Довідник команд CLI](CLI-Commands)-->
+<!--* [📶 Режим біндингу (BLE)](BLE-Binding)-->
+<!--* [🏗️ Архітектура ПЗ](Software-Architecture)-->
 
 ---
 
-### 📡 Meshtastic (Альтернативная прошивка)
-<!-- Подразделы плат. По мере создания новых плат добавляем их сюда простым списком -->
+### 📡 Meshtastic (Альтернативна прошивка)
+<!-- Підрозділи плат. У міру створення нових плат додаємо їх сюди простим списком -->
 * [❄️ tern-nRF52840 ProMicro](Meshtastic-tern-nRF52840-ProMicro)
 
 ---
 
 <!--### 🕸️ MeshCore-->
-<!--* [ℹ️ Обзор MeshCore](MeshCore-Overview)-->
-<!--* [⚙️ Совместимость и прошивка](MeshCore-Setup)-->
+<!--* [ℹ️ Огляд MeshCore](MeshCore-Overview)-->
+<!--* [⚙️ Сумісність та прошивка](MeshCore-Setup)-->
 
 ---
 
 <!--### 🌐 Reticulum Network Stack-->
-<!--* [ℹ️ Введение в Reticulum](Reticulum-Overview)-->
+<!--* [ℹ️ Вступ до Reticulum](Reticulum-Overview)-->
 <!--* [📻 Режим RNode (LoRa ТД/Модем)](RNode-Firmware)-->
 
 ---
 
-### 🔗 Ссылки
-* 📁 [GitHub Репозиторий](https://github.com/Ale-maker325/Tern)
+### 🔗 Посилання
+* 📁 [GitHub Репозиторій](https://github.com/Ale-maker325/Tern)
