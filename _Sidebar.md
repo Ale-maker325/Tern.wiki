@@ -11,7 +11,7 @@
 ### 📚 Tern (Основна прошивка)
 <!--* [🛠️ Апаратна частина](Hardware)-->
 * [❄️ tern-nRF52840 ProMicro (nRF52840)](Hardware-tern-nRF52840-ProMicro)
-<!--* [🐥 Tern Little (XIAO nRF52840)](Hardware-Tern-Little)-->
+* [⚙️ 3D Models](3D Models)
 <!--* [⚡ Tern Swift (ESP32-S3 Zero)](Hardware-Tern-Swift)-->
 <!--* [⚙️ Збирання та прошивка](Getting-Started)-->
 <!--* [💻 Довідник команд CLI](CLI-Commands)-->
