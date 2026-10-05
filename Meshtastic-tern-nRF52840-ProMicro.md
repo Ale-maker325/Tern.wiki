@@ -62,8 +62,10 @@
 | :--- | :--- | :--- | :--- |
 | **2.7.26** | 2S | — | 📥 [firmware/meshtastic/2.7.26](https://github.com/Ale-maker325/Tern/tree/main/firmware/meshtastic/2.7.26) |
 | **2.7.26** | 2S | ✅ так | 📥 [firmware/meshtastic/2.7.26_keyboard](https://github.com/Ale-maker325/Tern/tree/main/firmware/meshtastic/2.7.26_keyboard) |
+| **2.7.26** | 3S | ✅ так | 📥 [firmware/meshtastic/2.7.26_keyboard](https://github.com/Ale-maker325/Tern/tree/main/firmware/meshtastic/2.7.26_keyboard) — файл `…3S battery keyboard.uf2` |
 
-> 🔋 Для батареї **3S** готової прошивки немає — зберіть її самостійно ([варіант 3](#️-варіант-3-власна-збірка-у-vs-code)),
+> 🔋 Для батареї **3S** є готова прошивка з підтримкою USB-клавіатури — без клавіатури вона теж працює, лише чекає
+> 2 с під час старту. Прошивку 3S без клавіатури можна зібрати самостійно ([варіант 3](#️-варіант-3-власна-збірка-у-vs-code)),
 > обравши в `variant.h` рядок `BATTERY_3S_18650`.
 
 > ⌨️ **Прошивка з USB-клавіатурою** — оберіть її, якщо підключаєте клавіатуру
