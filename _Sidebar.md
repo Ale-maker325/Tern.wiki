@@ -20,6 +20,11 @@
 
 ---
 
+### 📦 Корпуси
+* [🔋 Корпуси для tern-nRF52840 ProMicro](Cases-tern-nRF52840-ProMicro)
+
+---
+
 ### 📡 Meshtastic (Альтернативна прошивка)
 <!-- Підрозділи плат. У міру створення нових плат додаємо їх сюди простим списком -->
 * [❄️ tern-nRF52840 ProMicro](Meshtastic-tern-nRF52840-ProMicro)
