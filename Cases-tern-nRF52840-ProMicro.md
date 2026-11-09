@@ -25,10 +25,10 @@
   <a href="https://raw.githubusercontent.com/Ale-maker325/Tern/main/3D%20Model/CASE%2018650/Screenshot_3.jpg"><img src="https://raw.githubusercontent.com/Ale-maker325/Tern/main/3D%20Model/CASE%2018650/Screenshot_3.jpg" alt="Корпус під 18650: загальний вигляд" width="32%"></a>
 </p>
 
+* 📥 **[Завантажити модель (CASE_nRF52840_TERN.zip, ~10 МБ)](https://github.com/Ale-maker325/Tern/raw/main/3D%20Model/CASE%2018650/CASE_nRF52840_TERN.zip)**
 * 📁 **[Папка з моделлю](https://github.com/Ale-maker325/Tern/tree/main/3D%20Model/CASE%2018650)**
 
-> 💡 Щоб завантажити модель, відкрийте в папці файл `CASE_nRF52840_TERN.STEP` (~51 МБ) і натисніть кнопку
-> завантаження **Download raw file** (стрілка вниз) у правому верхньому куті.
+> 💡 В архіві — файл `CASE_nRF52840_TERN.STEP`. Розпакуйте його й відкрийте в CAD-програмі.
 
 ---
 
