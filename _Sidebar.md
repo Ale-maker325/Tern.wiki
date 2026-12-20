@@ -28,6 +28,7 @@
 ### 📡 Meshtastic (Альтернативна прошивка)
 <!-- Підрозділи плат. У міру створення нових плат додаємо їх сюди простим списком -->
 * [❄️ tern-nRF52840 ProMicro](Meshtastic-tern-nRF52840-ProMicro)
+* [🔌 Реле по радіо (tern-nRF52840 ProMicro)](Meshtastic-Relay-tern-nRF52840-ProMicro)
 
 ---
 
